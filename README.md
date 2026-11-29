@@ -47,7 +47,9 @@ portfolio/
 │       ├── group_vars/
 │       ├── playbooks/
 │       ├── templates/
-│       └── tofu/
+        ├── tofu/
+│       └── README.md
+|       
 └── ya_practicum/
     ├── CI/
     │   └── CD/
