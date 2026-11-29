@@ -33,7 +33,7 @@
 - **CI/CD:** GitLab CI, GitHub Actions, Semaphore
 - **IaC:** Terraform, OpenTofu, Ansible
 - **Платформы:** Proxmox, Linux (Ubuntu/Debian), Windows
-- **Языки:** Bash, YAML, HCL, Jinja2
+- **Языки:** Bash, YAML
 
 ---
 
