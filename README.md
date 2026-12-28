@@ -1,7 +1,7 @@
 ﻿# 👨‍💻 Sergei Abrosimov — DevOps / SRE Portfolio
 
 
-## 🚀 Проекты
+## 🚀 Проекты (дополняются)
 
 ### 📦 ya_practicum
 Практические работы курса «DevOps-инженер» в Яндекс Практикуме.
